@@ -1,0 +1,1 @@
+Check both identities exactly for 2 <= k < 200000. Any single failure kills the claim as stated. Also check k = 0, 1 to mark where the law starts.
